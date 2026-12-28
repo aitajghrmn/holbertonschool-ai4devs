@@ -1,12 +1,14 @@
-function calculateAverage(numbers) {
-    let sum = 0;
-
-    for (let i = 0; i < numbers.length; i++) {
-        sum += numbers[i];
+public class bug3 {
+    static boolean isHello(String text) {
+        return text.equals("hello");
     }
 
-    return sum / (numbers.length - 1);
-}
+    public static void main(String[] args) {
+        String first = "hello";
+        String second = null;
 
-const nums = [10, 20, 30, 40];
-console.log(calculateAverage(nums));
+        System.out.println(isHello(first));
+        System.out.println(isHello(second));
+        System.out.println("Done");
+    }
+}
